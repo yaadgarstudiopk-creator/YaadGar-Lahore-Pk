@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YaadGar Premium Personalized Gifts Catalog 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        
+        @page :first {
+            margin: 0;
+        }
+        
+        .page {
+            width: 210mm;
+            height: 297mm;
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+        }
+        
+        .page:last-child {
+            page-break-after: auto;
+        }
+        
+        /* ===== COVER PAGE ===== */
+        .cover-page {
+            background: linear-gradient(135deg, #faf8f5 0%, #f5f0e8 50%, #efe8dc 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+        }
+        
+        .cover-decoration {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+        
+        .cover-decoration::before {
+            content: '';
+            position: absolute;
+            top: 30px;
+            left: 30px;
+            right: 30px;
+            bottom: 30px;
+            border: 2px solid #c9a962;
+            opacity: 0.4;
+        }
+        
+        .cover-decoration::after {
+            content: '';
+            position: absolute;
+            top: 45px;
+            left: 45px;
+            right: 45px;
+            bottom: 45px;
+            border: 1px solid #c9a962;
+            opacity: 0.25;
+        }
+        
+        .islamic-greeting {
+            font-family: 'Playfair Display', serif;
+            font-size: 28pt;
+            color: #8b7355;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        
+        .brand-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 52pt;
+            font-weight: 700;
+            color: #2c2416;
+            letter-spacing: 8px;
+            margin-bottom: 10px;
+        }
+        
+        .brand-tagline {
+            font-size: 14pt;
+            color: #8b7355;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+        }
+        
+        .cover-image {
+            width: 320px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            margin-bottom: 40px;
+        }
+        
+        .welcome-text {
+            font-size: 12pt;
+            color: #5a4d3d;
+            max-width: 400px;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+        
+        .features-row {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .feature-item {
+            text-align: center;
+        }
+        
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #c9a962, #a88b4a);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .feature-text {
+            font-size: 9pt;
+            color: #5a4d3d;
+            font-weight: 500;
+        }
+        
+        .whatsapp-cta {
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-size: 12pt;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 15px;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.3);
+        }
+        
+        .whatsapp-number {
+            font-size: 16pt;
+            font-weight: 700;
+            color: #128c7e;
+        }
+        
+        .social-links {
+            margin-top: 25px;
+            font-size: 9pt;
+            color: #8b7355;
+        }
+        
+        .cover-quote {
+            position: absolute;
+            bottom: 50px;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 11pt;
+            color: #8b7355;
+        }
+        
+        /* ===== WHY CHOOSE US PAGE ===== */
+        .why-page {
+            background: #faf8f5;
+            padding: 50px;
+        }
+        
+        .page-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .page-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28pt;
+            color: #2c2416;
+            margin-bottom: 8px;
+        }
+        
+        .page-header p {
+            font-size: 11pt;
+            color: #8b7355;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+        
+        .benefit-card {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+            border: 1px solid rgba(201, 169, 98, 0.2);
+        }
+        
+        .benefit-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 14pt;
+            color: #2c2416;
+            margin-bottom: 10px;
+        }
+        
+        .benefit-card p {
+            font-size: 9pt;
+            color: #5a4d3d;
+            line-height: 1.7;
+        }
+        
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            padding: 25px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+        }
+        
+        .trust-badge {
+            text-align: center;
+        }
+        
+        .trust-badge .number {
+            font-family: 'Playfair Display', serif;
+            font-size: 24pt;
+            font-weight: 700;
+            color: #c9a962;
+        }
+        
+        .trust-badge .label {
+            font-size: 8pt;
+            color: #5a4d3d;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* ===== PRODUCT PAGE ===== */
+        .product-page {
+            background: linear-gradient(180deg, #faf8f5 0%, #ffffff 100%);
+            padding: 40px 45px;
+        }
+        
+        .product-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+        
+        .product-category {
+            font-size: 9pt;
+            color: #8b7355;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .product-badge {
+            background: linear-gradient(135deg, #c9a962, #a88b4a);
+            color: white;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 8pt;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .product-main {
+            display: flex;
+            gap: 35px;
+        }
+        
+        .product-image-container {
+            flex: 0 0 280px;
+        }
+        
+        .product-image {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.12);
+        }
+        
+        .product-details {
+            flex: 1;
+        }
+        
+        .product-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 22pt;
+            color: #2c2416;
+            margin-bottom: 5px;
+        }
+        
+        .product-subtitle {
+            font-size: 11pt;
+            color: #8b7355;
+            margin-bottom: 20px;
+        }
+        
+        .product-price-box {
+            background: linear-gradient(135deg, #2c2416, #4a3f2e);
+            color: white;
+            padding: 18px 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+        
+        .price-label {
+            font-size: 9pt;
+            opacity: 0.8;
+            margin-bottom: 5px;
+        }
+        
+        .price-value {
+            font-family: 'Playfair Display', serif;
+            font-size: 18pt;
+            font-weight: 700;
+        }
+        
+        .price-note {
+            font-size: 8pt;
+            opacity: 0.7;
+            margin-top: 5px;
+        }
+        
+        .product-section {
+            margin-bottom: 18px;
+        }
+        
+        .product-section h4 {
+            font-size: 10pt;
+            color: #8b7355;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        
+        .product-section p, .product-section ul {
+            font-size: 9pt;
+            color: #5a4d3d;
+            line-height: 1.7;
+        }
+        
+        .customization-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        
+        .tag {
+            background: rgba(201, 169, 98, 0.15);
+            color: #8b7355;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 8pt;
+        }
+        
+        .payment-methods {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .payment-method {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 9pt;
+            color: #5a4d3d;
+        }
+        
+        .order-steps {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .step {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 8pt;
+            color: #5a4d3d;
+        }
+        
+        .step-number {
+            width: 22px;
+            height: 22px;
+            background: #c9a962;
+            color: white;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 9pt;
+            font-weight: 600;
+        }
+        
+        .product-cta {
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .whatsapp-btn {
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 10pt;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .product-footer {
+            position: absolute;
+            bottom: 25px;
+            left: 45px;
+            right: 45px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 8pt;
+            color: #8b7355;
+            border-top: 1px solid rgba(201, 169, 98, 0.3);
+            padding-top: 15px;
+        }
+        
+        /* ===== REVIEWS PAGE ===== */
+        .reviews-page {
+            background: #faf8f5;
+            padding: 50px;
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .review-card {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+        }
+        
+        .review-stars {
+            color: #c9a962;
+            font-size: 14pt;
+            margin-bottom: 12px;
+        }
+        
+        .review-text {
+            font-size: 10pt;
+            color: #5a4d3d;
+            line-height: 1.7;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+        
+        .reviewer-name {
+            font-weight: 600;
+            font-size: 10pt;
+            color: #2c2416;
+        }
+        
+        .reviewer-info {
+            font-size: 8pt;
+            color: #8b7355;
+        }
+        
+        .guarantee-box {
+            background: linear-gradient(135deg, #2c2416, #4a3f2e);
+            color: white;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .guarantee-box h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 18pt;
+            margin-bottom: 15px;
+        }
+        
+        .guarantee-box p {
+            font-size: 10pt;
+            opacity: 0.9;
+            line-height: 1.7;
+        }
+        
+        /* ===== FINAL CTA PAGE ===== */
+        .cta-page {
+            background: linear-gradient(135deg, #faf8f5 0%, #f5f0e8 50%, #efe8dc 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px;
+        }
+        
+        .cta-decoration {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+        
+        .cta-decoration::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 40px;
+            right: 40px;
+            bottom: 40px;
+            border: 2px solid #c9a962;
+            opacity: 0.3;
+            border-radius: 4px;
+        }
+        
+        .cta-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 36pt;
+            color: #2c2416;
+            margin-bottom: 15px;
+        }
+        
+        .cta-subtitle {
+            font-size: 12pt;
+            color: #8b7355;
+            margin-bottom: 40px;
+        }
+        
+        .cta-whatsapp-box {
+            background: white;
+            border-radius: 20px;
+            padding: 35px 50px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+            margin-bottom: 35px;
+        }
+        
+        .cta-whatsapp-btn {
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 30px;
+            font-size: 14pt;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        
+        .cta-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 22pt;
+            font-weight: 700;
+            color: #128c7e;
+        }
+        
+        .cta-features {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .cta-feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 10pt;
+            color: #5a4d3d;
+        }
+        
+        .cta-feature span {
+            width: 24px;
+            height: 24px;
+            background: #c9a962;
+            color: white;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+        
+        .thank-you {
+            font-family: 'Playfair Display', serif;
+            font-size: 18pt;
+            color: #2c2416;
+            margin-bottom: 15px;
+        }
+        
+        .dua-message {
+            font-size: 11pt;
+            color: #8b7355;
+            font-style: italic;
+            max-width: 400px;
+            line-height: 1.8;
+        }
+        
+        .final-brand {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(201, 169, 98, 0.3);
+        }
+        
+        .final-brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 20pt;
+            font-weight: 700;
+            color: #2c2416;
+            letter-spacing: 4px;
+        }
+        
+        .final-tagline {
+            font-size: 9pt;
+            color: #8b7355;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== COVER PAGE ===== -->
+    <div class="page cover-page">
+        <div class="cover-decoration"></div>
+        <div class="islamic-greeting">Assalamualaikum Warahmatullahi Wabarakatuh</div>
+        <div class="brand-logo">YAADGAR</div>
+        <div class="brand-tagline">Premium Personalized Gifts</div>
+        <img src="cover_hero.jpg" alt="YaadGar Premium Gifts" class="cover-image">
+        <p class="welcome-text">
+            Welcome to YaadGar — where every gift tells a story. We create premium personalized gifts crafted with love, care, and the finest quality for every special occasion.
+        </p>
+        <div class="features-row">
+            <div class="feature-item">
+                <div class="feature-icon">&#10003;</div>
+                <div class="feature-text">100% Custom Made</div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">&#10003;</div>
+                <div class="feature-text">Fast Delivery</div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">&#10003;</div>
+                <div class="feature-text">Premium Quality</div>
+            </div>
+        </div>
+        <a href="https://wa.me/923044100064" class="whatsapp-cta">ORDER ON WHATSAPP</a>
+        <div class="whatsapp-number">+92 304 4100064</div>
+        <div class="social-links">
+            Instagram: @yaadgar.pk | Email: yaadgar.studio.pk@gmail.com<br>
+            Lahore, Pakistan | Online Orders Only | Fast WhatsApp Response
+        </div>
+        <div class="cover-quote">"We don't just print products — we print memories."</div>
+    </div>
+
+    <!-- ===== WHY CHOOSE US PAGE ===== -->
+    <div class="page why-page">
+        <div class="page-header">
+            <h2>Why Choose YaadGar?</h2>
+            <p>Lahore's Most Trusted Personalized Gift Brand</p>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <h3>100% Custom Designs</h3>
+                <p>Every product is uniquely made for you — your photo, your name, your message. Nothing generic, ever. We ensure your vision comes to life perfectly.</p>
+            </div>
+            <div class="benefit-card">
+                <h3>Premium Print Quality</h3>
+                <p>We use top-grade printing technology to ensure vibrant, fade-resistant, long-lasting prints on every product. Your gift should last forever.</p>
+            </div>
+            <div class="benefit-card">
+                <h3>Fast 2-3 Day Delivery</h3>
+                <p>Order today, receive in 2-3 days in Lahore. We take delivery seriously because your occasions simply cannot wait.</p>
+            </div>
+            <div class="benefit-card">
+                <h3>Design Preview First</h3>
+                <p>We always send a design preview for your approval before printing. You can request changes until you're completely satisfied — no extra charge.</p>
+            </div>
+            <div class="benefit-card">
+                <h3>Friendly WhatsApp Support</h3>
+                <p>No complicated checkout — just message us! Our team is always available to guide you and ensure ordering is a smooth, pleasant experience.</p>
+            </div>
+            <div class="benefit-card">
+                <h3>Satisfaction Guarantee</h3>
+                <p>100% quality guaranteed. If there's any issue with your order, we'll remake it or provide a full refund. Your happiness is our top priority.</p>
+            </div>
+        </div>
+        <div class="trust-badges">
+            <div class="trust-badge">
+                <div class="number">100%</div>
+                <div class="label">Satisfaction</div>
+            </div>
+            <div class="trust-badge">
+                <div class="number">2-3</div>
+                <div class="label">Days Delivery</div>
+            </div>
+            <div class="trust-badge">
+                <div class="number">50%</div>
+                <div class="label">Advance Only</div>
+            </div>
+            <div class="trust-badge">
+                <div class="number">0%</div>
+                <div class="label">Hidden Charges</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT 1: SIGNATURE WHITE MUG ===== -->
+    <div class="page product-page">
+        <div class="product-header">
+            <span class="product-category">Custom Mug Collection</span>
+            <span class="product-badge">Bestseller</span>
+        </div>
+        <div class="product-main">
+            <div class="product-image-container">
+                <img src="product1_white_mug.jpg" alt="Signature White Mug" class="product-image">
+            </div>
+            <div class="product-details">
+                <h2 class="product-name">Signature White Mug</h2>
+                <p class="product-subtitle">Classic Edition</p>
+                <div class="product-price-box">
+                    <div class="price-label">PRICE</div>
+                    <div class="price-value">Available on WhatsApp</div>
+                    <div class="price-note">Competitive pricing | No hidden charges | Design preview included</div>
+                </div>
+                <div class="product-section">
+                    <h4>About This Product</h4>
+                    <p>Our premium white ceramic mug personalized with your photo, name, or heartfelt message on a glossy finish. Makes every morning feel special and every sip a memory.</p>
+                </div>
+                <div class="product-section">
+                    <h4>Customization Options</h4>
+                    <div class="customization-tags">
+                        <span class="tag">Photo</span>
+                        <span class="tag">Name</span>
+                        <span class="tag">Quote</span>
+                        <span class="tag">Calligraphy</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>Material & Quality</h4>
+                    <p>Premium grade white ceramic, glossy finish</p>
+                </div>
+                <div class="product-section">
+                    <h4>Delivery Time</h4>
+                    <p>2-3 days (Lahore) | 3-5 days (Pakistan)</p>
+                </div>
+                <div class="product-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method">Easypaisa</span>
+                        <span class="payment-method">JazzCash</span>
+                        <span class="payment-method">Bank Transfer</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>How to Order</h4>
+                    <div class="order-steps">
+                        <span class="step"><span class="step-number">1</span> Browse</span>
+                        <span class="step"><span class="step-number">2</span> WhatsApp</span>
+                        <span class="step"><span class="step-number">3</span> Preview</span>
+                        <span class="step"><span class="step-number">4</span> Confirm</span>
+                    </div>
+                </div>
+                <div class="product-cta">
+                    <a href="https://wa.me/923044100064" class="whatsapp-btn">Click to Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="product-footer">
+            <span>YaadGar Premium Gift Catalog</span>
+            <span>Product 01 of 10</span>
+            <span>wa.me/923044100064</span>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT 2: NAME & QUOTE MUG ===== -->
+    <div class="page product-page">
+        <div class="product-header">
+            <span class="product-category">Custom Mug Collection</span>
+            <span class="product-badge">Popular</span>
+        </div>
+        <div class="product-main">
+            <div class="product-image-container">
+                <img src="product2_quote_mug.jpg" alt="Name & Quote Mug" class="product-image">
+            </div>
+            <div class="product-details">
+                <h2 class="product-name">Name & Quote Mug</h2>
+                <p class="product-subtitle">Statement Edition</p>
+                <div class="product-price-box">
+                    <div class="price-label">PRICE</div>
+                    <div class="price-value">Available on WhatsApp</div>
+                    <div class="price-note">Competitive pricing | No hidden charges | Design preview included</div>
+                </div>
+                <div class="product-section">
+                    <h4>About This Product</h4>
+                    <p>A timeless white mug tailored to your words — a meaningful quote, a name, or a special date. Transform a simple mug into a personal statement piece.</p>
+                </div>
+                <div class="product-section">
+                    <h4>Customization Options</h4>
+                    <div class="customization-tags">
+                        <span class="tag">Name</span>
+                        <span class="tag">Quote</span>
+                        <span class="tag">Date</span>
+                        <span class="tag">Calligraphy</span>
+                        <span class="tag">Urdu Text</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>Material & Quality</h4>
+                    <p>High-quality white ceramic, UV-resistant print</p>
+                </div>
+                <div class="product-section">
+                    <h4>Delivery Time</h4>
+                    <p>2-3 days (Lahore) | 3-5 days (Pakistan)</p>
+                </div>
+                <div class="product-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method">Easypaisa</span>
+                        <span class="payment-method">JazzCash</span>
+                        <span class="payment-method">Bank Transfer</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>How to Order</h4>
+                    <div class="order-steps">
+                        <span class="step"><span class="step-number">1</span> Browse</span>
+                        <span class="step"><span class="step-number">2</span> WhatsApp</span>
+                        <span class="step"><span class="step-number">3</span> Preview</span>
+                        <span class="step"><span class="step-number">4</span> Confirm</span>
+                    </div>
+                </div>
+                <div class="product-cta">
+                    <a href="https://wa.me/923044100064" class="whatsapp-btn">Click to Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="product-footer">
+            <span>YaadGar Premium Gift Catalog</span>
+            <span>Product 02 of 10</span>
+            <span>wa.me/923044100064</span>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT 3: OBSIDIAN BLACK MUG ===== -->
+    <div class="page product-page">
+        <div class="product-header">
+            <span class="product-category">Custom Mug Collection</span>
+            <span class="product-badge">Premium</span>
+        </div>
+        <div class="product-main">
+            <div class="product-image-container">
+                <img src="product3_black_mug.jpg" alt="Obsidian Black Mug" class="product-image">
+            </div>
+            <div class="product-details">
+                <h2 class="product-name">Obsidian Black Mug</h2>
+                <p class="product-subtitle">Luxury Photo Edition</p>
+                <div class="product-price-box">
+                    <div class="price-label">PRICE</div>
+                    <div class="price-value">Available on WhatsApp</div>
+                    <div class="price-note">Competitive pricing | No hidden charges | Design preview included</div>
+                </div>
+                <div class="product-section">
+                    <h4>About This Product</h4>
+                    <p>Bold. Sophisticated. Unforgettable. Our Obsidian Black Mug elevates your cherished photo against a stunning matte-black canvas — a luxury gift that speaks volumes.</p>
+                </div>
+                <div class="product-section">
+                    <h4>Customization Options</h4>
+                    <div class="customization-tags">
+                        <span class="tag">Photo</span>
+                        <span class="tag">Name</span>
+                        <span class="tag">Art</span>
+                        <span class="tag">Design</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>Material & Quality</h4>
+                    <p>Premium matte-black ceramic, scratch-resistant coating</p>
+                </div>
+                <div class="product-section">
+                    <h4>Delivery Time</h4>
+                    <p>2-3 days (standard) | 5 days (premium packaging)</p>
+                </div>
+                <div class="product-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method">Easypaisa</span>
+                        <span class="payment-method">JazzCash</span>
+                        <span class="payment-method">Bank Transfer</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>How to Order</h4>
+                    <div class="order-steps">
+                        <span class="step"><span class="step-number">1</span> Browse</span>
+                        <span class="step"><span class="step-number">2</span> WhatsApp</span>
+                        <span class="step"><span class="step-number">3</span> Preview</span>
+                        <span class="step"><span class="step-number">4</span> Confirm</span>
+                    </div>
+                </div>
+                <div class="product-cta">
+                    <a href="https://wa.me/923044100064" class="whatsapp-btn">Click to Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="product-footer">
+            <span>YaadGar Premium Gift Catalog</span>
+            <span>Product 03 of 10</span>
+            <span>wa.me/923044100064</span>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT 4: MAGIC COLOR-CHANGE MUG ===== -->
+    <div class="page product-page">
+        <div class="product-header">
+            <span class="product-category">Magic Mug Collection</span>
+            <span class="product-badge">Exclusive</span>
+        </div>
+        <div class="product-main">
+            <div class="product-image-container">
+                <img src="product4_magic_mug.jpg" alt="Magic Color-Change Mug" class="product-image">
+            </div>
+            <div class="product-details">
+                <h2 class="product-name">Magic Color-Change Mug</h2>
+                <p class="product-subtitle">Personalized Name & Art Edition</p>
+                <div class="product-price-box">
+                    <div class="price-label">PRICE</div>
+                    <div class="price-value">Available on WhatsApp</div>
+                    <div class="price-note">Competitive pricing | No hidden charges | Design preview included</div>
+                </div>
+                <div class="product-section">
+                    <h4>About This Product</h4>
+                    <p>Watch your design come alive! This heat-sensitive mug reveals your custom name or artwork when filled with hot liquid — creating a magical, unforgettable experience.</p>
+                </div>
+                <div class="product-section">
+                    <h4>Customization Options</h4>
+                    <div class="customization-tags">
+                        <span class="tag">Photo Reveal</span>
+                        <span class="tag">Name</span>
+                        <span class="tag">Art</span>
+                        <span class="tag">Surprise Message</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>Material & Quality</h4>
+                    <p>Heat-sensitive ceramic, food-grade safe</p>
+                </div>
+                <div class="product-section">
+                    <h4>Delivery Time</h4>
+                    <p>2-3 days (Lahore) | 3-5 days (Pakistan)</p>
+                </div>
+                <div class="product-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method">Easypaisa</span>
+                        <span class="payment-method">JazzCash</span>
+                        <span class="payment-method">Bank Transfer</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>How to Order</h4>
+                    <div class="order-steps">
+                        <span class="step"><span class="step-number">1</span> Browse</span>
+                        <span class="step"><span class="step-number">2</span> WhatsApp</span>
+                        <span class="step"><span class="step-number">3</span> Preview</span>
+                        <span class="step"><span class="step-number">4</span> Confirm</span>
+                    </div>
+                </div>
+                <div class="product-cta">
+                    <a href="https://wa.me/923044100064" class="whatsapp-btn">Click to Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="product-footer">
+            <span>YaadGar Premium Gift Catalog</span>
+            <span>Product 04 of 10</span>
+            <span>wa.me/923044100064</span>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT 5: BIRTHDAY MEMORY COLLAGE FRAME ===== -->
+    <div class="page product-page">
+        <div class="product-header">
+            <span class="product-category">Custom Frame Collection</span>
+            <span class="product-badge">Trending</span>
+        </div>
+        <div class="product-main">
+            <div class="product-image-container">
+                <img src="product5_collage_frame.jpg" alt="Birthday Memory Collage Frame" class="product-image">
+            </div>
+            <div class="product-details">
+                <h2 class="product-name">Birthday Memory Collage Frame</h2>
+                <p class="product-subtitle">Custom Edition</p>
+                <div class="product-price-box">
+                    <div class="price-label">PRICE</div>
+                    <div class="price-value">Available on WhatsApp</div>
+                    <div class="price-note">Competitive pricing | No hidden charges | Design preview included</div>
+                </div>
+                <div class="product-section">
+                    <h4>About This Product</h4>
+                    <p>A beautifully designed personalized collage frame capturing your most special memories in one elegant layout — with custom photos, highlighted birthday date, and a heartfelt message.</p>
+                </div>
+                <div class="product-section">
+                    <h4>Customization Options</h4>
+                    <div class="customization-tags">
+                        <span class="tag">Multi-photo Collage</span>
+                        <span class="tag">Name</span>
+                        <span class="tag">Date</span>
+                        <span class="tag">Message</span>
+                        <span class="tag">Theme</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>Material & Quality</h4>
+                    <p>High-resolution print, premium frame finish</p>
+                </div>
+                <div class="product-section">
+                    <h4>Delivery Time</h4>
+                    <p>2-3 days (Lahore) | 3-5 days (Pakistan)</p>
+                </div>
+                <div class="product-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method">Easypaisa</span>
+                        <span class="payment-method">JazzCash</span>
+                        <span class="payment-method">Bank Transfer</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>How to Order</h4>
+                    <div class="order-steps">
+                        <span class="step"><span class="step-number">1</span> Browse</span>
+                        <span class="step"><span class="step-number">2</span> WhatsApp</span>
+                        <span class="step"><span class="step-number">3</span> Preview</span>
+                        <span class="step"><span class="step-number">4</span> Confirm</span>
+                    </div>
+                </div>
+                <div class="product-cta">
+                    <a href="https://wa.me/923044100064" class="whatsapp-btn">Click to Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="product-footer">
+            <span>YaadGar Premium Gift Catalog</span>
+            <span>Product 05 of 10</span>
+            <span>wa.me/923044100064</span>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT 6: MAGIC REVEAL MUG ===== -->
+    <div class="page product-page">
+        <div class="product-header">
+            <span class="product-category">Magic Mug Collection</span>
+            <span class="product-badge">Magical</span>
+        </div>
+        <div class="product-main">
+            <div class="product-image-container">
+                <img src="product10_magic_reveal.jpg" alt="Magic Reveal Mug" class="product-image">
+            </div>
+            <div class="product-details">
+                <h2 class="product-name">Magic Reveal Mug</h2>
+                <p class="product-subtitle">Surprise Moment Edition</p>
+                <div class="product-price-box">
+                    <div class="price-label">PRICE</div>
+                    <div class="price-value">Available on WhatsApp</div>
+                    <div class="price-note">Competitive pricing | No hidden charges | Design preview included</div>
+                </div>
+                <div class="product-section">
+                    <h4>About This Product</h4>
+                    <p>Pour hot liquid and watch your hidden photo, love note, or collage dramatically appear. A magical surprise that turns everyday moments into unforgettable memories.</p>
+                </div>
+                <div class="product-section">
+                    <h4>Customization Options</h4>
+                    <div class="customization-tags">
+                        <span class="tag">Photo Collage</span>
+                        <span class="tag">Love Note</span>
+                        <span class="tag">Surprise Message</span>
+                        <span class="tag">Quote</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>Material & Quality</h4>
+                    <p>Premium heat-sensitive black coating, food-grade ceramic</p>
+                </div>
+                <div class="product-section">
+                    <h4>Delivery Time</h4>
+                    <p>2-3 days (Lahore) | 3-5 days (Pakistan)</p>
+                </div>
+                <div class="product-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method">Easypaisa</span>
+                        <span class="payment-method">JazzCash</span>
+                        <span class="payment-method">Bank Transfer</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>How to Order</h4>
+                    <div class="order-steps">
+                        <span class="step"><span class="step-number">1</span> Browse</span>
+                        <span class="step"><span class="step-number">2</span> WhatsApp</span>
+                        <span class="step"><span class="step-number">3</span> Preview</span>
+                        <span class="step"><span class="step-number">4</span> Confirm</span>
+                    </div>
+                </div>
+                <div class="product-cta">
+                    <a href="https://wa.me/923044100064" class="whatsapp-btn">Click to Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="product-footer">
+            <span>YaadGar Premium Gift Catalog</span>
+            <span>Product 06 of 10</span>
+            <span>wa.me/923044100064</span>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT 7: HEART SHAPE MIRROR FRAME ===== -->
+    <div class="page product-page">
+        <div class="product-header">
+            <span class="product-category">Mirror Frame Collection</span>
+            <span class="product-badge">Limited</span>
+        </div>
+        <div class="product-main">
+            <div class="product-image-container">
+                <img src="product6_heart_frame.jpg" alt="Heart Shape Mirror Frame" class="product-image">
+            </div>
+            <div class="product-details">
+                <h2 class="product-name">Heart Shape Mirror Frame</h2>
+                <p class="product-subtitle">Love Edition</p>
+                <div class="product-price-box">
+                    <div class="price-label">PRICE</div>
+                    <div class="price-value">Available on WhatsApp</div>
+                    <div class="price-note">Competitive pricing | No hidden charges | Design preview included</div>
+                </div>
+                <div class="product-section">
+                    <h4>About This Product</h4>
+                    <p>The most romantic gift in our collection — a heart-shaped mirror frame carrying your love story in every reflection. Perfect for couples, proposals, and anniversary surprises.</p>
+                </div>
+                <div class="product-section">
+                    <h4>Customization Options</h4>
+                    <div class="customization-tags">
+                        <span class="tag">Couple Photo</span>
+                        <span class="tag">Love Message</span>
+                        <span class="tag">Names & Date</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>Material & Quality</h4>
+                    <p>Mirror-chrome premium finish, velvet gift packaging</p>
+                </div>
+                <div class="product-section">
+                    <h4>Delivery Time</h4>
+                    <p>3-5 days (includes premium packaging)</p>
+                </div>
+                <div class="product-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method">Easypaisa</span>
+                        <span class="payment-method">JazzCash</span>
+                        <span class="payment-method">Bank Transfer</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>How to Order</h4>
+                    <div class="order-steps">
+                        <span class="step"><span class="step-number">1</span> Browse</span>
+                        <span class="step"><span class="step-number">2</span> WhatsApp</span>
+                        <span class="step"><span class="step-number">3</span> Preview</span>
+                        <span class="step"><span class="step-number">4</span> Confirm</span>
+                    </div>
+                </div>
+                <div class="product-cta">
+                    <a href="https://wa.me/923044100064" class="whatsapp-btn">Click to Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="product-footer">
+            <span>YaadGar Premium Gift Catalog</span>
+            <span>Product 07 of 10</span>
+            <span>wa.me/923044100064</span>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT 8: ROUND MIRROR FRAME ===== -->
+    <div class="page product-page">
+        <div class="product-header">
+            <span class="product-category">Mirror Frame Collection</span>
+            <span class="product-badge">Limited</span>
+        </div>
+        <div class="product-main">
+            <div class="product-image-container">
+                <img src="product7_round_frame.jpg" alt="Round Mirror Frame" class="product-image">
+            </div>
+            <div class="product-details">
+                <h2 class="product-name">Round Mirror Frame</h2>
+                <p class="product-subtitle">Reflective Elegance</p>
+                <div class="product-price-box">
+                    <div class="price-label">PRICE</div>
+                    <div class="price-value">Available on WhatsApp</div>
+                    <div class="price-note">Competitive pricing | No hidden charges | Design preview included</div>
+                </div>
+                <div class="product-section">
+                    <h4>About This Product</h4>
+                    <p>A masterpiece of modern gifting — stunning polished mirror-chrome surface that reflects your world while displaying a beautifully personalized photo with a unique 3D depth effect.</p>
+                </div>
+                <div class="product-section">
+                    <h4>Customization Options</h4>
+                    <div class="customization-tags">
+                        <span class="tag">Photo</span>
+                        <span class="tag">Design</span>
+                        <span class="tag">Names</span>
+                        <span class="tag">Message</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>Material & Quality</h4>
+                    <p>Polished mirror-chrome, premium gift box included</p>
+                </div>
+                <div class="product-section">
+                    <h4>Delivery Time</h4>
+                    <p>3-5 days (includes premium packaging)</p>
+                </div>
+                <div class="product-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method">Easypaisa</span>
+                        <span class="payment-method">JazzCash</span>
+                        <span class="payment-method">Bank Transfer</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>How to Order</h4>
+                    <div class="order-steps">
+                        <span class="step"><span class="step-number">1</span> Browse</span>
+                        <span class="step"><span class="step-number">2</span> WhatsApp</span>
+                        <span class="step"><span class="step-number">3</span> Preview</span>
+                        <span class="step"><span class="step-number">4</span> Confirm</span>
+                    </div>
+                </div>
+                <div class="product-cta">
+                    <a href="https://wa.me/923044100064" class="whatsapp-btn">Click to Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="product-footer">
+            <span>YaadGar Premium Gift Catalog</span>
+            <span>Product 08 of 10</span>
+            <span>wa.me/923044100064</span>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT 9: CLASSIC PHOTO FRAME ===== -->
+    <div class="page product-page">
+        <div class="product-header">
+            <span class="product-category">Photo Frame Collection</span>
+            <span class="product-badge">Classic</span>
+        </div>
+        <div class="product-main">
+            <div class="product-image-container">
+                <img src="product8_classic_frame.jpg" alt="Classic Photo Frame" class="product-image">
+            </div>
+            <div class="product-details">
+                <h2 class="product-name">Classic Photo Frame</h2>
+                <p class="product-subtitle">8x12 Keepsake Edition</p>
+                <div class="product-price-box">
+                    <div class="price-label">PRICE</div>
+                    <div class="price-value">Available on WhatsApp</div>
+                    <div class="price-note">Competitive pricing | No hidden charges | Design preview included</div>
+                </div>
+                <div class="product-section">
+                    <h4>About This Product</h4>
+                    <p>Preserve your most precious moments in our handcrafted Classic Photo Frame. Timeless design with rich MDF wood border, crystal-clear glass, and your photo printed & mounted inside.</p>
+                </div>
+                <div class="product-section">
+                    <h4>Customization Options</h4>
+                    <div class="customization-tags">
+                        <span class="tag">Your Photo</span>
+                        <span class="tag">Sizes: 4x6</span>
+                        <span class="tag">5x7</span>
+                        <span class="tag">6x8 inch</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>Material & Quality</h4>
+                    <p>Premium MDF wood border, crystal-clear protective glass</p>
+                </div>
+                <div class="product-section">
+                    <h4>Delivery Time</h4>
+                    <p>2-3 days (Lahore) | 3-5 days (Pakistan)</p>
+                </div>
+                <div class="product-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method">Easypaisa</span>
+                        <span class="payment-method">JazzCash</span>
+                        <span class="payment-method">Bank Transfer</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>How to Order</h4>
+                    <div class="order-steps">
+                        <span class="step"><span class="step-number">1</span> Browse</span>
+                        <span class="step"><span class="step-number">2</span> WhatsApp</span>
+                        <span class="step"><span class="step-number">3</span> Preview</span>
+                        <span class="step"><span class="step-number">4</span> Confirm</span>
+                    </div>
+                </div>
+                <div class="product-cta">
+                    <a href="https://wa.me/923044100064" class="whatsapp-btn">Click to Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="product-footer">
+            <span>YaadGar Premium Gift Catalog</span>
+            <span>Product 09 of 10</span>
+            <span>wa.me/923044100064</span>
+        </div>
+    </div>
+
+    <!-- ===== PRODUCT 10: ELEGANT PHOTO FRAME ===== -->
+    <div class="page product-page">
+        <div class="product-header">
+            <span class="product-category">Photo Frame Collection</span>
+            <span class="product-badge">Popular</span>
+        </div>
+        <div class="product-main">
+            <div class="product-image-container">
+                <img src="product9_elegant_frame.jpg" alt="Elegant Photo Frame" class="product-image">
+            </div>
+            <div class="product-details">
+                <h2 class="product-name">Elegant Photo Frame</h2>
+                <p class="product-subtitle">6x8 Premium Edition</p>
+                <div class="product-price-box">
+                    <div class="price-label">PRICE</div>
+                    <div class="price-value">Available on WhatsApp</div>
+                    <div class="price-note">Competitive pricing | No hidden charges | Design preview included</div>
+                </div>
+                <div class="product-section">
+                    <h4>About This Product</h4>
+                    <p>Where sophistication meets sentimentality. Larger in scale, richer in detail — designed to be the centrepiece of any room with luxury-grade decorative border and anti-glare glass.</p>
+                </div>
+                <div class="product-section">
+                    <h4>Customization Options</h4>
+                    <div class="customization-tags">
+                        <span class="tag">Your Photo</span>
+                        <span class="tag">Sizes: 6x8</span>
+                        <span class="tag">8x10 inch</span>
+                        <span class="tag">Custom Message</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>Material & Quality</h4>
+                    <p>Luxury-grade decorative frame, anti-glare protective glass</p>
+                </div>
+                <div class="product-section">
+                    <h4>Delivery Time</h4>
+                    <p>2-3 days (Lahore) | 3-5 days (Pakistan)</p>
+                </div>
+                <div class="product-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-methods">
+                        <span class="payment-method">Easypaisa</span>
+                        <span class="payment-method">JazzCash</span>
+                        <span class="payment-method">Bank Transfer</span>
+                    </div>
+                </div>
+                <div class="product-section">
+                    <h4>How to Order</h4>
+                    <div class="order-steps">
+                        <span class="step"><span class="step-number">1</span> Browse</span>
+                        <span class="step"><span class="step-number">2</span> WhatsApp</span>
+                        <span class="step"><span class="step-number">3</span> Preview</span>
+                        <span class="step"><span class="step-number">4</span> Confirm</span>
+                    </div>
+                </div>
+                <div class="product-cta">
+                    <a href="https://wa.me/923044100064" class="whatsapp-btn">Click to Order on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+        <div class="product-footer">
+            <span>YaadGar Premium Gift Catalog</span>
+            <span>Product 10 of 10</span>
+            <span>wa.me/923044100064</span>
+        </div>
+    </div>
+
+    <!-- ===== REVIEWS PAGE ===== -->
+    <div class="page reviews-page">
+        <div class="page-header">
+            <h2>What Our Customers Say</h2>
+            <p>Real experiences from customers in Lahore</p>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"The custom mug for my husband was absolutely incredible! Quality exceeded all expectations and delivered in 2 days. Will definitely order again for Eid!"</p>
+                <div class="reviewer-name">Ayesha K.</div>
+                <div class="reviewer-info">Birthday Gift — Lahore</div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"The magic reveal mug for my wife was a HUGE hit! She loved the surprise. The YaadGar team was very patient and helpful. Highly recommended!"</p>
+                <div class="reviewer-name">Omar F.</div>
+                <div class="reviewer-info">Anniversary Gift — Lahore</div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Ordered a heart mirror frame for our anniversary. The packaging was so beautiful and quality was outstanding. It's the centrepiece of our living room now."</p>
+                <div class="reviewer-name">Sara M.</div>
+                <div class="reviewer-info">Couple Frame — Lahore</div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Custom photo frame for my mother. Print quality is outstanding — vibrant colors, super premium feel. My mother was in tears. Thank you YaadGar!"</p>
+                <div class="reviewer-name">Hamza A.</div>
+                <div class="reviewer-info">Mother's Day — Lahore</div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Absolutely love the obsidian black mug! The matte finish looks so premium. Ordering process on WhatsApp was super easy. 10/10 experience!"</p>
+                <div class="reviewer-name">Zara A.</div>
+                <div class="reviewer-info">Eid Gift — Lahore</div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Birthday collage frame for my best friend. Creative team, beautiful design, arrived perfectly wrapped. My friend absolutely loved it. Great service!"</p>
+                <div class="reviewer-name">Bilal H.</div>
+                <div class="reviewer-info">Birthday Gift — Lahore</div>
+            </div>
+        </div>
+        <div class="guarantee-box">
+            <h3>100% Satisfaction Guarantee</h3>
+            <p>We stand behind every product we create. If you're not completely satisfied with your order, we'll remake it or provide a full refund — no questions asked. Your happiness is our promise.</p>
+        </div>
+    </div>
+
+    <!-- ===== FINAL CTA PAGE ===== -->
+    <div class="page cta-page">
+        <div class="cta-decoration"></div>
+        <h2 class="cta-title">Ready to Order?</h2>
+        <p class="cta-subtitle">Let's Create Your Perfect Gift Together</p>
+        <div class="cta-whatsapp-box">
+            <a href="https://wa.me/923044100064" class="cta-whatsapp-btn">Order on WhatsApp Now</a>
+            <div class="cta-number">+92 304 4100064</div>
+        </div>
+        <div class="cta-features">
+            <div class="cta-feature"><span>✓</span> Design Preview Included</div>
+            <div class="cta-feature"><span>✓</span> 100% Satisfaction Guaranteed</div>
+            <div class="cta-feature"><span>✓</span> Fast 2-3 Day Delivery</div>
+            <div class="cta-feature"><span>✓</span> Friendly WhatsApp Support</div>
+        </div>
+        <h3 class="thank-you">Jazakallah Khair — Thank You for Choosing YaadGar</h3>
+        <p class="dua-message">May Allah bless you and your loved ones with joy and happiness. Ameen.</p>
+        <div class="final-brand">
+            <div class="final-brand-name">YAADGAR</div>
+            <div class="final-tagline">"Because every memory deserves to be remembered forever."</div>
+        </div>
+    </div>
+</body>
+</html>

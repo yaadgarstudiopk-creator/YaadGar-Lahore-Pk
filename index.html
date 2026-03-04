@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YaadGar | Premium Personalized Gifts in Lahore – Custom Mugs, Frames & More</title>
+  <meta name="description" content="YaadGar – Lahore's trusted personalized gift brand. Custom mugs, photo frames, couple gifts & more. 100% custom-made, fast delivery. Order via WhatsApp only." />
+  <meta name="keywords" content="personalized gifts Lahore, custom mugs Lahore, photo frames Lahore, couple gifts, name mugs, birthday gifts Lahore, Eid gifts Lahore, WhatsApp gifts Pakistan" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* ===============================
+   PREMIUM GLOBAL UPGRADE
+================================= */
+
+:root {
+  --primary: #0f172a;
+  --accent: #ff6b35;
+  --light: #ffffff;
+  --gray: #f5f5f7;
+  --glass: rgba(255, 255, 255, 0.08);
+  --shadow-soft: 0 10px 30px rgba(0,0,0,0.08);
+  --shadow-hover: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--gray);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===============================
+   PREMIUM NAVBAR
+================================= */
+
+header, .navbar {
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.85);
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s ease;
+}
+
+header.sticky, .navbar.sticky {
+  box-shadow: var(--shadow-hover);
+}
+
+/* ===============================
+   HERO SECTION UPGRADE
+================================= */
+
+.hero {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #fff;
+  padding: 100px 20px;
+  border-radius: 0 0 40px 40px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  opacity: 0.9;
+  margin-top: 15px;
+}
+
+.hero .btn {
+  background: var(--accent);
+  padding: 14px 28px;
+  border-radius: 50px;
+  transition: 0.3s ease;
+  box-shadow: var(--shadow-soft);
+}
+
+.hero .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* ===============================
+   PRODUCT CARD PREMIUM STYLE
+================================= */
+
+.product-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.4s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.product-card img {
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+.product-card h3 {
+  font-weight: 600;
+}
+
+.product-card .price {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* ===============================
+   GLASSMORPHISM SECTION EFFECT
+================================= */
+
+.glass-section {
+  background: var(--glass);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  box-shadow: var(--shadow-soft);
+  padding: 40px;
+}
+
+/* ===============================
+   BUTTON MICRO INTERACTIONS
+================================= */
+
+button, .btn {
+  transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  transform: scale(1.05);
+}
+
+/* ===============================
+   SCROLL REVEAL ANIMATION
+================================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===============================
+   WHATSAPP FLOATING BUTTON
+================================= */
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25D366;
+  color: #fff;
+  padding: 15px;
+  border-radius: 50%;
+  box-shadow: var(--shadow-hover);
+  transition: 0.3s ease;
+  z-index: 999;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+
+/* ===============================
+   LOADING ANIMATION
+================================= */
+
+.loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.loader::after {
+  content: "";
+  width: 40px;
+  height: 40px;
+  border: 4px solid #ddd;
+  border-top: 4px solid var(--accent);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* ===============================
+   RESPONSIVE IMPROVEMENT
+================================= */
+
+@media(max-width:768px){
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .product-card {
+    margin-bottom: 20px;
+  }
+}
+  </style>
+</head>
+<body>
+
+<div id="topbar" aria-label="Announcement banner">
+  <div class="container-custom">
+    <div class="topbar-inner">
+      <div class="topbar-content">
+        <svg class="gift-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/>
+          <line x1="12" y1="22" x2="12" y2="7"/>
+          <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
+          <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+        </svg>
+        <p>
+          <span class="text-gold">🌙 Limited Eid Slots Available</span>
+          <span class="sm-inline"> – </span>
+          <span class="sm-block">Order Before 25 Ramadan for Guaranteed Delivery</span>
+        </p>
+      </div>
+      <button id="topbar-close" class="topbar-close" aria-label="Close banner">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container-custom">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" id="nav-logo-link">
+        <img src="assets/images/Products/logo-new.png" alt="YaadGar" style="width:90px;padding-top:10%;display:block;">
+      </a>
+      <div class="nav-links" role="list">
+        <a href="#home"          class="nav-link" role="listitem">Home</a>
+        <a href="#products"      class="nav-link" role="listitem">Products</a>
+        <a href="#how-it-works"  class="nav-link" role="listitem">How It Works</a>
+        <a href="#why-choose-us" class="nav-link" role="listitem">Why Us</a>
+        <a href="#reviews"       class="nav-link" role="listitem">Reviews</a>
+        <a href="#faq"           class="nav-link" role="listitem">FAQ</a>
+      </div>
+      <div class="nav-cta">
+        <a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20to%20order%20a%20personalized%20gift%20from%20YaadGar." target="_blank" rel="noopener noreferrer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          💬 Order on WhatsApp
+        </a>
+      </div>
+      <button id="nav-hamburger" class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <svg id="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+  <div class="mobile-menu-backdrop" id="mobile-menu-backdrop"></div>
+  <div class="mobile-menu-panel">
+    <nav class="mobile-nav-links">
+      <a href="#home"          class="mobile-nav-link">Home</a>
+      <a href="#products"      class="mobile-nav-link">Products</a>
+      <a href="#how-it-works"  class="mobile-nav-link">How It Works</a>
+      <a href="#why-choose-us" class="mobile-nav-link">Why Us</a>
+      <a href="#reviews"       class="mobile-nav-link">Reviews</a>
+      <a href="#faq"           class="mobile-nav-link">FAQ</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20to%20order%20a%20personalized%20gift%20from%20YaadGar." target="_blank" rel="noopener noreferrer" class="btn-primary">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        💬 Order on WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<main class="mobile-padding">
+
+  <!-- HERO -->
+  <section id="home" aria-label="Hero section">
+    <div class="hero-bg-pattern bg-pattern-islamic"></div>
+    <div class="hero-particles" id="hero-particles" aria-hidden="true"></div>
+    <div class="hero-bottom-gradient" aria-hidden="true"></div>
+    <div class="container-custom">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-headline" id="hero-headline">
+            <h1 class="hero-h1">
+              <span>Turn Every Memory Into </span>
+              <span class="text-maroon">A Timeless Gift 💝</span>
+            </h1>
+              <!-- Urdu Translation -->
+    <p class="hero-urdu">ہر یاد کو ایک لازوال تحفہ میں تبدیل کریں۔</p>
+          </div>
+          <div class="hero-subtext" id="hero-subtext">
+            <p>Premium Personalized Gifts in Lahore &mdash; Custom Frames &bull; Name Mugs &bull; Couple Gifts &bull; Special Occasion Gifts</p>
+            <div class="hero-badge-pills">
+              <span class="hero-pill pill-maroon">📍 Lahore-Based</span>
+              <span class="hero-pill pill-gold">🎨 100% Custom-Made</span>
+              <span class="hero-pill pill-maroon">⚡ Fast Delivery</span>
+              <span class="hero-pill pill-gold">💬 Price on WhatsApp</span>
+            </div>
+          </div>
+          <div class="hero-cta" id="hero-cta">
+            <a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20to%20get%20a%20price%20for%20a%20personalized%20gift%20from%20YaadGar." target="_blank" rel="noopener noreferrer" class="btn-primary">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              💬 Get Price on WhatsApp
+            </a>
+            <button class="btn-secondary" id="hero-view-products">
+              View Products
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="hero-trust" id="hero-trust">
+            <div class="trust-badge">
+              <div class="trust-badge-icon gold">⚡</div>
+              <div class="trust-badge-label">
+                <p class="title">Fast 2–3 Day Delivery</p>
+                <p class="sub">In Lahore &amp; Other Cities</p>
+              </div>
+            </div>
+            <div class="trust-badge">
+              <div class="trust-badge-icon maroon">✓</div>
+              <div class="trust-badge-label">
+                <p class="title">100% Quality Guaranteed</p>
+                <p class="sub">Premium Print Quality</p>
+              </div>
+            </div>
+            <div class="trust-badge">
+              <div class="trust-badge-icon gold">♥</div>
+              <div class="trust-badge-label">
+                <p class="title">Hundreds of Happy Customers</p>
+                <p class="sub">Trusted in Lahore</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-images" aria-hidden="true">
+          <div class="hero-product hero-product-1" id="hp1">
+            <div class="product-float-wrapper float-anim-1">
+              <div class="product-float-glow gold"></div>
+              <img src="assets/images/Products/Product 1/WM.jfif" alt="Custom Name Mug" loading="lazy" />
+            </div>
+          </div>
+          <div class="hero-product hero-product-2" id="hp2">
+            <div class="product-float-wrapper float-anim-2">
+              <div class="product-float-glow maroon"></div>
+              <img src="assets/images/Products/MM.jpg" alt="Couple Photo Mug" loading="lazy" />
+            </div>
+          </div>
+          <div class="hero-product hero-product-3" id="hp3">
+            <div class="product-float-wrapper float-anim-3">
+              <div class="product-float-glow gold"></div>
+              <img src="assets/images/Products/Product 9/WF.jfif" alt="Photo Frame" loading="lazy" />
+            </div>
+          </div>
+          <div class="hero-product hero-product-4" id="hp4">
+            <div class="product-float-wrapper float-anim-4">
+              <div class="product-float-glow maroon"></div>
+              <img src="assets/images/Products/F1.jpg" alt="Black Photo Frame" loading="lazy" />
+            </div>
+          </div>
+          <div class="hero-product hero-product-5" id="hp5">
+            <div class="product-float-wrapper float-anim-5">
+              <div class="product-float-glow gold"></div>
+              <img src="assets/images/Products/HMF2.jpg" alt="Mirror Frame" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OCCASIONS -->
+  <section id="occasions" class="occasions-section" aria-label="Gifts for every occasion">
+    <div class="hero-bg-pattern bg-pattern-islamic" style="position:absolute;inset:0;opacity:0.2;" aria-hidden="true"></div>
+    <div class="occasions-inner">
+      <h2 class="occasions-title">🎁 Gifts for Every Occasion</h2>
+      <p class="occasions-sub">✨ Personalize with names, photos, or heartfelt messages — delivered in Lahore in 2–3 days.</p>
+      <div class="gift-cards-grid">
+        <div class="gift-card"><div class="gift-card-emoji">❤️</div><h3>For Him</h3><p>Custom mugs, frames &amp; keepsakes</p></div>
+        <div class="gift-card"><div class="gift-card-emoji">💕</div><h3>For Her</h3><p>Heart mirrors, cushions &amp; frames</p></div>
+        <div class="gift-card"><div class="gift-card-emoji">👨‍👩‍👧</div><h3>For Parents</h3><p>Family photo frames &amp; memory gifts</p></div>
+        <div class="gift-card"><div class="gift-card-emoji">🎉</div><h3>For Friends</h3><p>Funny mugs, name gifts &amp; more</p></div>
+        <div class="gift-card"><div class="gift-card-emoji">🌙</div><h3>Eid Special</h3><p>Premium Eid gifts &amp; hampers</p></div>
+      </div>
+      <a href="https://wa.me/923044100064?text=Hi%2C%20I%20need%20a%20personalized%20gift%20for%20a%20special%20occasion." target="_blank" rel="noopener noreferrer" class="wa-strip-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        💬 Ask Us What's Perfect for Your Occasion
+      </a>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section-padding" aria-label="Our products">
+    <div class="container-custom">
+      <div class="section-header reveal">
+        <h2>Our Bestselling <span class="text-maroon">Custom Gifts</span></h2>
+        <p>Limited Daily Orders – We Focus on Quality Over Quantity</p>
+      </div>
+      <div class="products-grid" id="products-grid"></div>
+      <div class="products-cta reveal">
+        <a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20to%20discuss%20a%20custom%20gift%20order%20with%20YaadGar." target="_blank" rel="noopener noreferrer" class="btn-secondary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          💬 Discuss Custom Order on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WA STRIP 1 -->
+  <div class="wa-section-strip">
+    <p>💡 <strong>All prices are available on WhatsApp only.</strong> Message us to get a quote!</p>
+    <a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20prices%20for%20personalized%20gifts%20from%20YaadGar." target="_blank" rel="noopener noreferrer" class="wa-strip-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      💬 Order on WhatsApp
+    </a>
+  </div>
+
+  <!-- HOW TO ORDER -->
+  <section id="how-it-works" class="section-padding" aria-label="How to order" style="position:relative;">
+    <div class="hero-bg-pattern bg-pattern-islamic" style="position:absolute;inset:0;opacity:0.3;"></div>
+    <div class="container-custom" style="position:relative;z-index:1;">
+      <div class="section-header reveal">
+        <h2>How To <span class="text-maroon">Order</span></h2>
+        <p>Getting your personalized gift is super easy — just 4 simple steps!</p>
+      </div>
+      <div class="how-steps-container">
+        <div class="how-connector-line" id="how-line" aria-hidden="true">
+          <div class="how-connector-track"><div class="how-connector-fill" id="how-line-fill"></div></div>
+        </div>
+        <div class="how-steps-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));">
+          <div class="how-step" id="how-step-0">
+            <div class="how-step-number" aria-hidden="true">1</div>
+            <div class="how-step-icon-wrapper gold" style="transition-delay:0.2s;">
+              <div class="how-step-icon-glow gold" aria-hidden="true"></div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            </div>
+            <h3>Select Your Product</h3>
+            <p>Browse our collection — mugs, frames, couple gifts &amp; more. Pick what you love!</p>
+            <div class="how-step-arrow" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="animation:bounce-subtle 1.5s ease-in-out infinite"><path d="M12 5v14M5 12l7 7 7-7"/></svg></div>
+          </div>
+          <div class="how-step" id="how-step-1" style="transition-delay:0.2s;">
+            <div class="how-step-number" aria-hidden="true">2</div>
+            <div class="how-step-icon-wrapper maroon" style="transition-delay:0.4s;">
+              <div class="how-step-icon-glow maroon" aria-hidden="true"></div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Send Photo/Name on WhatsApp</h3>
+            <p>Message us your photo, name, or design idea — we'll guide you through every detail.</p>
+            <div class="how-step-arrow" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="animation:bounce-subtle 1.5s ease-in-out infinite;animation-delay:0.2s"><path d="M12 5v14M5 12l7 7 7-7"/></svg></div>
+          </div>
+          <div class="how-step" id="how-step-2" style="transition-delay:0.4s;">
+            <div class="how-step-number" aria-hidden="true">3</div>
+            <div class="how-step-icon-wrapper gold" style="transition-delay:0.6s;">
+              <div class="how-step-icon-glow gold" aria-hidden="true"></div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3>Get Final Price &amp; Preview</h3>
+            <p>We send you a design preview &amp; final price. Approve it and confirm your order!</p>
+            <div class="how-step-arrow" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="animation:bounce-subtle 1.5s ease-in-out infinite;animation-delay:0.4s"><path d="M12 5v14M5 12l7 7 7-7"/></svg></div>
+          </div>
+          <div class="how-step" id="how-step-3" style="transition-delay:0.6s;">
+            <div class="how-step-number" aria-hidden="true">4</div>
+            <div class="how-step-icon-wrapper maroon" style="transition-delay:0.8s;">
+              <div class="how-step-icon-glow maroon" aria-hidden="true"></div>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3>Confirm &amp; Relax — We Prepare Your Gift 🎁</h3>
+            <p>Sit back! We craft your gift with care and deliver it to your door in Lahore.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20to%20start%20an%20order%20from%20YaadGar." target="_blank" rel="noopener noreferrer" class="btn-primary" style="font-size:16px;padding:14px 32px;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          📲 Start Order on WhatsApp
+        </a>
+      </div>
+      <div class="how-payment-banner" id="how-payment-banner">
+        <div class="glass-card">
+          <h4>Easy Payment Options</h4>
+          <p>We accept Easypaisa, JazzCash, and Bank Transfer. Half payment after design approval, remaining on delivery.</p>
+          <div class="payment-methods">
+            <div class="payment-method"><span class="payment-method-dot green"></span><span>Easypaisa</span></div>
+            <div class="payment-method"><span class="payment-method-dot red"></span><span>JazzCash</span></div>
+            <div class="payment-method"><span class="payment-method-dot blue"></span><span>Bank Transfer</span></div>
+            <!--<div class="payment-method"><span class="payment-method-dot gold"></span><span>Cash on Delivery</span></div>-->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why-choose-us" class="section-padding" aria-label="Why choose YaadGar">
+    <div class="hero-bg-pattern bg-pattern-islamic" style="position:absolute;inset:0;opacity:0.4;"></div>
+    <div style="position:absolute;top:5rem;left:2.5rem;width:8rem;height:8rem;background:rgba(212,160,23,0.05);border-radius:50%;filter:blur(3rem);" aria-hidden="true"></div>
+    <div style="position:absolute;bottom:5rem;right:2.5rem;width:10rem;height:10rem;background:rgba(139,26,26,0.05);border-radius:50%;filter:blur(3rem);" aria-hidden="true"></div>
+    <div class="container-custom" style="position:relative;z-index:1;">
+      <div class="section-header reveal">
+        <h2>Why Lahore Chooses <span class="text-maroon">YaadGar?</span></h2>
+        <p>We're not just another gift shop — we're your partners in creating unforgettable memories.</p>
+      </div>
+      <div class="why-grid">
+        <div class="feature-card glass-card" id="why-0">
+          <div class="feature-card-border"></div><div class="feature-card-corner-tr" aria-hidden="true"></div><div class="feature-card-corner-bl" aria-hidden="true"></div>
+          <div class="feature-icon gold"><div class="feature-icon-glow gold" aria-hidden="true"></div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+          </div>
+          <h3>✔ 100% Customized Designs</h3>
+          <p>Every product is uniquely made for you — your photo, your name, your message. Nothing generic, ever.</p>
+        </div>
+        <div class="feature-card glass-card" id="why-1" style="transition-delay:0.15s;">
+          <div class="feature-card-border"></div><div class="feature-card-corner-tr" aria-hidden="true"></div><div class="feature-card-corner-bl" aria-hidden="true"></div>
+          <div class="feature-icon maroon"><div class="feature-icon-glow maroon" aria-hidden="true"></div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>✔ Premium Print Quality</h3>
+          <p>We use top-grade printing technology to ensure vibrant, fade-resistant, and long-lasting prints on every product.</p>
+        </div>
+        <div class="feature-card glass-card" id="why-2" style="transition-delay:0.3s;">
+          <div class="feature-card-border"></div><div class="feature-card-corner-tr" aria-hidden="true"></div><div class="feature-card-corner-bl" aria-hidden="true"></div>
+          <div class="feature-icon gold"><div class="feature-icon-glow gold" aria-hidden="true"></div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>✔ Fast Lahore Delivery</h3>
+          <p>Order today, receive in 2–3 days in Lahore. We take delivery seriously because your occasions can't wait.</p>
+        </div>
+        <div class="feature-card glass-card" id="why-3" style="transition-delay:0.45s;">
+          <div class="feature-card-border"></div><div class="feature-card-corner-tr" aria-hidden="true"></div><div class="feature-card-corner-bl" aria-hidden="true"></div>
+          <div class="feature-icon maroon"><div class="feature-icon-glow maroon" aria-hidden="true"></div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+          </div>
+          <h3>✔ Perfect for Every Occasion</h3>
+          <p>Eid, Birthdays, Anniversaries, Weddings — we make every occasion special with the perfect personalized gift.</p>
+        </div>
+        <div class="feature-card glass-card" id="why-4" style="transition-delay:0.6s;">
+          <div class="feature-card-border"></div><div class="feature-card-corner-tr" aria-hidden="true"></div><div class="feature-card-corner-bl" aria-hidden="true"></div>
+          <div class="feature-icon gold"><div class="feature-icon-glow gold" aria-hidden="true"></div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3>✔ Friendly WhatsApp Support</h3>
+          <p>No complicated checkout — just message us! Our team is always available to help you design your perfect gift.</p>
+        </div>
+      </div>
+      <div class="emotional-tagline-box">
+        <p>"We don't just print products — we print memories."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WA STRIP 2 -->
+  <div class="wa-section-strip wa-strip-green">
+    <a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20to%20order%20a%20personalized%20gift%20from%20YaadGar." target="_blank" rel="noopener noreferrer" style="color:#fff;font-size:18px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:10px;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      💬 Order on WhatsApp — Prices Available on WhatsApp Only!
+    </a>
+  </div>
+
+  <!-- TRUST & BRAND CREDIBILITY -->
+  <section class="trust-brand-section" aria-label="Brand credibility">
+    <div class="hero-bg-pattern bg-pattern-islamic" style="position:absolute;inset:0;opacity:0.3;" aria-hidden="true"></div>
+    <div style="max-width:1100px;margin:auto;text-align:center;position:relative;z-index:1;">
+      <h2 class="trust-brand-title">Serving Customers Across Lahore 💚</h2>
+      <p class="trust-brand-text">YaadGar is a Lahore-based personalized gift brand focused on quality, emotions, and premium printing. Every product is carefully prepared and quality-checked before delivery.</p>
+      <div class="trust-icons-row">
+        <div class="trust-icon-card"><div class="trust-icon-emoji">🤝</div><h4>Handmade with Care</h4><p>Every gift crafted with personal attention</p></div>
+        <div class="trust-icon-card"><div class="trust-icon-emoji">✅</div><h4>Quality Checked</h4><p>Inspected before every delivery</p></div>
+        <div class="trust-icon-card"><div class="trust-icon-emoji">🚀</div><h4>Fast Delivery</h4><p>2–3 days delivery in Lahore</p></div>
+        <div class="trust-icon-card"><div class="trust-icon-emoji">💬</div><h4>WhatsApp First</h4><p>Easy ordering — no app needed</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="reviews-section" aria-label="Customer reviews">
+    <div style="max-width:900px;margin:auto;text-align:center;">
+      <h2 class="reviews-title" style="color:white;">⭐ Customer Reviews</h2>
+      <p class="reviews-sub" style="color:white;">We are excited to serve our first customers in Lahore ❤️ Your honest feedback will be featured here very soon!</p>
+      <div class="coming-box">
+        <h3>💖 Be Our First Happy Customer</h3>
+        <p>Order today and your review could be the first one showcased on YaadGar. We promise premium quality, fast delivery, and gifts made with love.</p>
+        <a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20to%20place%20an%20order%20with%20YaadGar." target="_blank" rel="noopener noreferrer" class="review-btn">Place Your Order on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WA STRIP 3 -->
+  <div style="background:linear-gradient(135deg,#c9184a,#8b1a1a);padding:24px 20px;text-align:center;">
+    <p style="color:rgba(255,255,255,0.9);font-size:14px;margin:0 0 10px;">🎁 Ready to make someone smile? Get your custom gift now!</p>
+    <a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20to%20order%20a%20personalized%20gift%20from%20YaadGar." target="_blank" rel="noopener noreferrer" class="wa-strip-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      💬 Order on WhatsApp
+    </a>
+  </div>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-padding" aria-label="Frequently asked questions">
+    <div class="faq-deco-left" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+    <div class="faq-deco-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg></div>
+    <div class="hero-bg-pattern bg-pattern-islamic" style="position:absolute;inset:0;opacity:0.3;" aria-hidden="true"></div>
+    <div class="container-custom" style="position:relative;z-index:1;">
+      <div class="section-header reveal" id="faq-header">
+        <h2>Frequently Asked <span class="text-maroon">Questions</span></h2>
+        <p>Got questions? We've got answers. If you don't find what you're looking for, feel free to contact us.</p>
+      </div>
+      <div class="faq-list" id="faq-list"></div>
+      <div class="faq-cta" id="faq-cta">
+        <p>Still have questions?</p>
+        <a href="https://wa.me/923044100064?text=Hi%2C%20I%20have%20a%20question%20about%20YaadGar." target="_blank" rel="noopener noreferrer" class="btn-primary">Chat with Us on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta-section" class="section-padding" aria-label="Call to action">
+    <div class="hero-bg-pattern bg-pattern-islamic" style="position:absolute;inset:0;opacity:0.1;" aria-hidden="true"></div>
+    <div class="cta-particles" id="cta-particles" aria-hidden="true"></div>
+    <div class="container-custom" style="position:relative;z-index:1;">
+      <div class="cta-content">
+        <div class="cta-headline" id="cta-headline"><h2>Ready to Create Something <span class="text-gold">Special?</span></h2></div>
+        <div class="cta-subtext" id="cta-subtext">
+          <p>Premium custom mugs, photo frames, cushions &amp; gifts in Lahore. Perfect for couples, anniversaries, birthdays &amp; Eid surprises.</p>
+          <p>"Because every memory deserves to be remembered forever."</p>
+          <div class="cta-limited"><span class="cta-limited-dot"></span><span>🌙 Limited Eid Slots Available – Order Before 25 Ramadan for Guaranteed Delivery</span></div>
+        </div>
+        <div class="cta-buttons" id="cta-buttons">
+          <a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20to%20order%20a%20personalized%20gift%20from%20YaadGar." target="_blank" rel="noopener noreferrer" class="cta-btn-wa">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Order on WhatsApp Now
+          </a>
+        </div>
+        <div class="cta-phone" id="cta-phone">
+          <a href="tel:+923044100064">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.71 3.41 2 2 0 0 1 3.72 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.87-.87a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Or call us: +923044100064
+          </a>
+        </div>
+        <div class="cta-indicators" id="cta-indicators">
+          <div class="cta-indicator"><span class="value">2–3 Days</span><span class="label">Delivery</span></div>
+          <div class="cta-indicator"><span class="value">50%</span><span class="label">Advance Only</span></div>
+          <div class="cta-indicator"><span class="value">100%</span><span class="label">Satisfaction</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer aria-label="Site footer">
+  <div class="hero-bg-pattern bg-pattern-islamic" style="position:absolute;inset:0;opacity:0.05;" aria-hidden="true"></div>
+  <div class="container-custom" style="position:relative;z-index:1;">
+    <div class="footer-inner">
+      <div class="footer-col" id="footer-col-0">
+        <a href="#home" class="nav-logo">
+          <img src="assets/images/Products/logo-new.png" alt="YaadGar" style="width:90px;margin-bottom:16px;">
+        </a>
+        <p class="footer-about-text">We don't just print products — we print memories.</p>
+        <p class="footer-about-text2">YaadGar is a Lahore-based personalized gift brand focused on quality, emotions, and premium printing. Every product is carefully prepared and checked before delivery.</p>
+        <div style="margin-top:16px;display:flex;flex-direction:column;gap:8px;">
+          <p style="color:#aaa;font-size:13px;display:flex;align-items:flex-start;gap:8px;"><span>📍</span><span>Lahore Based — Online Orders Only</span></p>
+          <p style="color:#aaa;font-size:13px;display:flex;align-items:flex-start;gap:8px;"><span>📦</span><span>Delivery Available Across Lahore</span></p>
+          <p style="color:#aaa;font-size:13px;display:flex;align-items:flex-start;gap:8px;"><span>📲</span><span>Orders via WhatsApp Only</span></p>
+          
+        </div>
+      </div>
+      <div class="footer-col" id="footer-col-1" style="transition-delay:0.1s;">
+        <h4 class="footer-col-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home"          class="footer-link"><span class="footer-link-dot"></span>Home</a></li>
+          <li><a href="#products"      class="footer-link"><span class="footer-link-dot"></span>Products</a></li>
+          <li><a href="#how-it-works"  class="footer-link"><span class="footer-link-dot"></span>How It Works</a></li>
+          <li><a href="#why-choose-us" class="footer-link"><span class="footer-link-dot"></span>Why Us</a></li>
+          <li><a href="#reviews"       class="footer-link"><span class="footer-link-dot"></span>Reviews</a></li>
+          <li><a href="#faq"           class="footer-link"><span class="footer-link-dot"></span>FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col" id="footer-col-2" style="transition-delay:0.2s;">
+        <h4 class="footer-col-title">Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <a href="https://wa.me/923044100064" target="_blank" rel="noopener noreferrer" class="footer-contact-item whatsapp">
+              <div class="footer-contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+              <div><p class="footer-contact-label">WhatsApp</p><p class="footer-contact-value">+923044100064</p></div>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:yaadgar.studio.pk@gmail.com" class="footer-contact-item">
+              <div class="footer-contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              <div><p class="footer-contact-label">Email</p><p class="footer-contact-value">yaadgar.studio.pk@gmail.com</p></div>
+            </a>
+          </li>
+          <li>
+            <div class="footer-contact-item" style="cursor:default;">
+              <div class="footer-contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><p class="footer-contact-label">Location</p><p class="footer-contact-value">Lahore, Pakistan</p></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-col" id="footer-col-3" style="transition-delay:0.3s;">
+    <h4 class="footer-col-title">Follow Us</h4>
+    <p class="footer-about-text2" style="margin-bottom:1.5rem;">
+        Stay updated with our latest products and offers!
+    </p>
+    <div class="footer-social">
+        <!-- WhatsApp Link -->
+        <a href="https://wa.me/923044100064" target="_blank" rel="noopener noreferrer" class="footer-social-link whatsapp" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            
+        </a>
+
+        <!-- Website Link -->
+        <a href="https://yaadgar.pk" target="_blank" rel="noopener noreferrer" class="footer-social-link website" aria-label="Website">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20"/>
+            </svg>
+            
+        </a>
+    </div>
+
+    <div class="footer-payments">
+        <p class="footer-payments-label">We Accept:</p>
+        <div class="footer-payment-tags">                                      
+            <span class="footer-payment-tag">Easypaisa</span>
+            <span class="footer-payment-tag">JazzCash</span>
+            <span class="footer-payment-tag">Bank</span>
+        </div>
+    </div>
+</div>
+    </div>
+    <div class="footer-divider" id="footer-divider"></div>
+    <div class="footer-bottom" id="footer-bottom">
+      <p class="footer-copyright">© <span id="current-year"></span> YaadGar. All Rights Reserved.</p>
+      <p class="footer-made-with">Made with <svg class="footer-heart-icon" viewBox="0 0 24 24" stroke-width="0"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> in Lahore, Pakistan</p>
+    </div>
+  </div>
+</footer>
+
+<!-- PRODUCT MODAL -->
+<div id="product-modal" role="dialog" aria-modal="true" aria-label="Product details">
+  <div class="modal-backdrop" id="modal-backdrop"></div>
+  <div class="modal-panel">
+    <button class="modal-close" id="modal-close" aria-label="Close modal">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/923044100064?text=Hi%2C%20I%20want%20to%20order%20a%20personalized%20gift%20from%20YaadGar." class="floating-button whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Order">
+  <i class="fab fa-whatsapp"></i>
+</a>
+<a href="mailto:yaadgar.studio.pk@gmail.com?subject=YaadGar%20Order&body=Hi%2C%20I%20want%20to%20order%20a%20personalized%20gift." class="floating-button email" target="_blank" rel="noopener noreferrer" aria-label="Email Us">
+  <i class="fas fa-envelope"></i>
+</a>
+
+<script src="js/main.js"></script>
+
+<script>
+  window.addEventListener("scroll", function() {
+  document.querySelectorAll(".reveal").forEach(function(el) {
+    const windowHeight = window.innerHeight;
+    const elementTop = el.getBoundingClientRect().top;
+    if (elementTop < windowHeight - 100) {
+      el.classList.add("active");
+    }
+  });
+});
+</script>
+</body>
+</html>
